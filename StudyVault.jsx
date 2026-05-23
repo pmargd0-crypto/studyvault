@@ -113,9 +113,9 @@ const ACHIEVEMENTS = [
 ];
 
 const SOUNDS = [
-  { id: "rain", name: "Rain Room", icon: "🌧️", active: false },
+  { id: "rain", name: "Rain room", icon: "🌧️", active: false },
   { id: "library", name: "Library", icon: "📚", active: true },
-  { id: "cafe", name: "Café", icon: "☕", active: false },
+  { id: "cafe", name: "Cafe", icon: "☕", active: false },
   { id: "lofi", name: "Lo-fi Music", icon: "🎵", active: false },
   { id: "fire", name: "Fireplace", icon: "🔥", active: false },
   { id: "nature", name: "Nature", icon: "🌿", active: false },
